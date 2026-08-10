@@ -1,4 +1,7 @@
 
+</think>
+
+
 
 ## 通过 Docker 部署 
 为了方便大家移植部署，这边将 `unpub` 打包成 `docker` 镜像环境
@@ -7,7 +10,7 @@
 首先拉取 GitHub 地址  代码，安装 [docker](https://www.docker.com/get-started/) 环境,  然后在项目根目录下执行下面命令即可
 
 ```sh
-# install docker and cd docker-compose.yml file 
+# Navigate to the project directory containing docker-compose.yml
 docker compose up -d 
 ```
 
